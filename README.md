@@ -1,4 +1,4 @@
-# Hola, soy Fernando 👋🤖
+# Hola, soy Fer 👋🤖
 
 Estudiante de Sistemas Digitales en preparatoria, próximamente en **Ingeniería Mecatrónica**. Me apasiona la electrónica, los microcontroladores y combinar hardware con inteligencia artificial.
 
